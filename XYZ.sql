@@ -1,0 +1,13 @@
+cdcreate database XYZ;
+show databases;
+use xyz;
+create table employee_info (id int primary key, name varchar(50), salary int not null);
+show tables;
+insert into employee_info (ID, name, salary) values (1, "adam", 25000), (2, "bob" , 30000), (3, "casey", 40000);
+select * from employee_info;
+alter table employee_info add service varchar(20);
+update employee_info set service = case when name = "adam" then "10 years" when name = 'bob' then "20 years" when name = "casey" then "25 years" else service end;
+insert into employee_info (ID, name, salary, service) values (4, "kushal", 25000,"5 years");
+alter table employee_info drop column salary;
+alter table employee_info add column salary int not null;
+update employee_info set salary = case when name = "adam" then 25000 when name = 'bob' then 30000 when name = "casey" then 40000 when name = "kushal" then 25000 else service end;
