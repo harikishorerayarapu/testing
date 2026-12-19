@@ -11,3 +11,4 @@ insert into employee_info (ID, name, salary, service) values (4, "kushal", 25000
 alter table employee_info drop column salary;
 alter table employee_info add column salary int not null;
 update employee_info set salary = case when name = "adam" then 25000 when name = 'bob' then 30000 when name = "casey" then 40000 when name = "kushal" then 25000 else service end;
+create table employee_address (id int primary key, address varchar(50), city varchar(20), state varchar(20), country varchar(20));
