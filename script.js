@@ -1,5 +1,13 @@
 const form = document.querySelector("#registration-form");
 const message = document.querySelector("#form-message");
+const dateOfBirth = document.querySelector("#date-of-birth");
+
+const today = new Date();
+dateOfBirth.max = [
+  today.getFullYear(),
+  String(today.getMonth() + 1).padStart(2, "0"),
+  String(today.getDate()).padStart(2, "0"),
+].join("-");
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -8,16 +16,9 @@ form.addEventListener("submit", (event) => {
 
   const formData = new FormData(form);
   const name = String(formData.get("name")).trim();
-  const location = String(formData.get("location")).trim();
-  const destination = String(formData.get("destination"));
+  const studentId = String(formData.get("studentId")).trim();
 
-  if (!name || !location) {
-    message.textContent = "Please enter your name and location.";
-    message.hidden = false;
-    return;
-  }
-
-  message.textContent = `Thanks, ${name}! Your registration from ${location} to ${destination} has been received.`;
+  message.textContent = `Thanks, ${name}! Student ID ${studentId} has been registered.`;
   message.hidden = false;
 });
 
