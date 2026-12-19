@@ -18,7 +18,7 @@ form.addEventListener("submit", (event) => {
   const name = String(formData.get("name")).trim();
   const studentId = String(formData.get("studentId")).trim();
 
-  message.textContent = `Thanks, ${name}! Student ID ${studentId} has been registered.`;
+  message.textContent = `Thanks, ${name}! Student ID ${studentId} has been submitted.`;
   message.hidden = false;
 });
 

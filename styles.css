@@ -90,12 +90,6 @@ h1 span { color: var(--green); }
 .welcome-note p { margin: 0; color: #78877f; font-size: 11px; line-height: 1.65; }
 .welcome-note strong { color: #354a40; font-size: 12px; }
 
-.school-art { position: relative; width: 190px; height: 57px; overflow: hidden; margin-top: 55px; }
-.school-sun { position: absolute; top: 3px; left: 80px; width: 24px; height: 24px; border-radius: 50%; background: #e9c779; }
-.school-hill { position: absolute; bottom: -31px; width: 145px; height: 70px; border-radius: 50% 50% 0 0; }
-.hill-one { left: -21px; background: #d7e9dc; }
-.hill-two { right: -49px; bottom: -40px; background: #c3dfcf; }
-
 .form-card {
   padding: 32px 35px 26px;
   border: 1px solid #e4ebe6;
@@ -174,7 +168,7 @@ h1 span { color: var(--green); }
   .eyebrow { margin-bottom: 15px; }
   h1 { font-size: clamp(34px, 9vw, 44px); letter-spacing: -2px; }
   .intro-copy { max-width: 330px; margin-top: 12px; font-size: 12px; }
-  .welcome-note, .school-art { display: none; }
+  .welcome-note { display: none; }
   .form-card { padding: 26px 23px 22px; }
   .card-heading { margin-bottom: 21px; }
   .step-badge { margin-bottom: 15px; }

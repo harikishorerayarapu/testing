@@ -4,48 +4,43 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f8f6">
-    <meta name="description" content="Register a student with Evergreen Academy.">
-    <title>Student registration | Evergreen Academy</title>
+    <meta name="description" content="Submit student information to the company portal.">
+    <title>Student details | Company Portal</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <main class="page-shell">
       <header class="site-header">
-        <a class="brand" href="#" aria-label="Evergreen Academy home">
+        <a class="brand" href="#" aria-label="Company Portal home">
           <span class="brand-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none">
               <path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
               <path d="M6.5 11v5.2c3.4 2.4 7.6 2.4 11 0V11M21 9v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>evergreen <span class="brand-accent">academy</span></span>
+          <span>company <span class="brand-accent">portal</span></span>
         </a>
-        <span class="header-note"><span class="status-dot"></span>Student registration</span>
+        <span class="header-note"><span class="status-dot"></span>Student information</span>
       </header>
 
       <section class="registration-layout" aria-labelledby="page-title">
         <div class="intro">
-          <p class="eyebrow"><span class="eyebrow-line"></span>A BRIGHT START BEGINS HERE</p>
-          <h1 id="page-title">Welcome to a<br><span>world of learning.</span></h1>
-          <p class="intro-copy">A few details are all we need to get your student’s school journey underway.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span>STUDENT INFORMATION</p>
+          <h1 id="page-title">A simple way to<br><span>share student details.</span></h1>
+          <p class="intro-copy">Enter the student’s information below to submit their details to the company portal.</p>
           <div class="welcome-note">
             <span class="welcome-icon" aria-hidden="true">✦</span>
-            <p><strong>Every student belongs.</strong><br>We’re happy you’re joining our school community.</p>
-          </div>
-          <div class="school-art" aria-hidden="true">
-            <span class="school-sun"></span>
-            <span class="school-hill hill-one"></span>
-            <span class="school-hill hill-two"></span>
+            <p><strong>Clear, accurate records.</strong><br>Please check each detail before submitting.</p>
           </div>
         </div>
 
         <section class="form-card" aria-labelledby="form-title">
           <div class="card-heading">
             <span class="step-badge">01 <span>/ 01</span></span>
-            <p class="card-kicker">STUDENT DETAILS</p>
-            <h2 id="form-title">Student registration</h2>
-            <p class="card-description">Please fill in the details below.</p>
+            <p class="card-kicker">COMPANY PORTAL</p>
+            <h2 id="form-title">Student details</h2>
+            <p class="card-description">Complete all four fields to continue.</p>
           </div>
 
           <form id="registration-form">
@@ -55,13 +50,13 @@
             </div>
 
             <div class="field">
-              <label for="name">Student name</label>
+              <label for="name">Name</label>
               <input id="name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="e.g. Alex Morgan" required>
             </div>
 
             <div class="field">
-              <label for="location">Location</label>
-              <input id="location" name="location" type="text" autocomplete="address-level2" maxlength="100" placeholder="City or town" required>
+              <label for="department">Department</label>
+              <input id="department" name="department" type="text" maxlength="80" placeholder="Enter department" required>
             </div>
 
             <div class="field">
@@ -69,46 +64,13 @@
               <input id="date-of-birth" name="dateOfBirth" type="date" autocomplete="bday" required>
             </div>
 
-            <div class="field-row">
-              <div class="field">
-                <label for="class">Class</label>
-                <select id="class" name="class" required>
-                  <option value="" disabled selected>Select class</option>
-                  <option value="1">Class 1</option>
-                  <option value="2">Class 2</option>
-                  <option value="3">Class 3</option>
-                  <option value="4">Class 4</option>
-                  <option value="5">Class 5</option>
-                  <option value="6">Class 6</option>
-                  <option value="7">Class 7</option>
-                  <option value="8">Class 8</option>
-                  <option value="9">Class 9</option>
-                  <option value="10">Class 10</option>
-                  <option value="11">Class 11</option>
-                  <option value="12">Class 12</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="section">Section</label>
-                <select id="section" name="section" required>
-                  <option value="" disabled selected>Select section</option>
-                  <option value="A">Section A</option>
-                  <option value="B">Section B</option>
-                  <option value="C">Section C</option>
-                  <option value="D">Section D</option>
-                </select>
-              </div>
-            </div>
-
-            <button class="submit-button" type="submit">
-              Submit registration <span aria-hidden="true">→</span>
-            </button>
+            <button class="submit-button" type="submit">Submit <span aria-hidden="true">→</span></button>
             <p class="form-footnote"><span aria-hidden="true">✦</span> Please check all details before submitting.</p>
             <p class="form-message" id="form-message" role="status" aria-live="polite" hidden></p>
           </form>
         </section>
       </section>
-      <footer class="page-footer"><span>EVERGREEN ACADEMY</span><span>Learn, grow, and flourish.</span></footer>
+      <footer class="page-footer"><span>COMPANY PORTAL</span><span>Student information form</span></footer>
     </main>
   </body>
 </html>
