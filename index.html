@@ -3,80 +3,99 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f7fb">
-    <meta name="description" content="Register your passenger details for a railway journey.">
-    <title>Railway passenger registration</title>
+    <meta name="theme-color" content="#f4f8f6">
+    <meta name="description" content="Register a student with Evergreen Academy.">
+    <title>Student registration | Evergreen Academy</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <main class="page-shell">
       <header class="site-header">
-        <a class="brand" href="#" aria-label="Trackline home">
+        <a class="brand" href="#" aria-label="Evergreen Academy home">
           <span class="brand-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none">
-              <path d="M7 3.75h10a2.25 2.25 0 0 1 2.25 2.25v9A3.25 3.25 0 0 1 16 18.25H8A3.25 3.25 0 0 1 4.75 15V6A2.25 2.25 0 0 1 7 3.75Z" stroke="currentColor" stroke-width="1.7"/>
-              <path d="M5 11h14M8 7.5h.01M16 7.5h.01M8 18.25l-1.5 2M16 18.25l1.5 2M8 15h.01M16 15h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M6.5 11v5.2c3.4 2.4 7.6 2.4 11 0V11M21 9v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
-          <span>trackline</span>
+          <span>evergreen <span class="brand-accent">academy</span></span>
         </a>
-        <span class="header-note"><span class="status-dot"></span>Passenger registration</span>
+        <span class="header-note"><span class="status-dot"></span>Student registration</span>
       </header>
 
       <section class="registration-layout" aria-labelledby="page-title">
         <div class="intro">
-          <p class="eyebrow"><span class="eyebrow-line"></span>YOUR NEXT JOURNEY STARTS HERE</p>
-          <h1 id="page-title">A few details.<br><span>A whole new journey.</span></h1>
-          <p class="intro-copy">Register your passenger information to get your railway journey underway.</p>
-          <div class="journey-note">
-            <span class="journey-icon" aria-hidden="true">↗</span>
-            <p><strong>Make it a good trip.</strong><br>Your details help us prepare for your journey.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span>A BRIGHT START BEGINS HERE</p>
+          <h1 id="page-title">Welcome to a<br><span>world of learning.</span></h1>
+          <p class="intro-copy">A few details are all we need to get your student’s school journey underway.</p>
+          <div class="welcome-note">
+            <span class="welcome-icon" aria-hidden="true">✦</span>
+            <p><strong>Every student belongs.</strong><br>We’re happy you’re joining our school community.</p>
           </div>
-          <div class="track-art" aria-hidden="true">
-            <span class="track-stop stop-one"></span>
-            <span class="track-stop stop-two"></span>
-            <span class="track-stop stop-three"></span>
-            <span class="track-line"></span>
+          <div class="school-art" aria-hidden="true">
+            <span class="school-sun"></span>
+            <span class="school-hill hill-one"></span>
+            <span class="school-hill hill-two"></span>
           </div>
         </div>
 
         <section class="form-card" aria-labelledby="form-title">
           <div class="card-heading">
-            <div class="step-badge">01 <span>/ 01</span></div>
-            <p class="card-kicker">PASSENGER DETAILS</p>
-            <h2 id="form-title">Let’s get you registered</h2>
-            <p class="card-description">Enter your information below to continue.</p>
+            <span class="step-badge">01 <span>/ 01</span></span>
+            <p class="card-kicker">STUDENT DETAILS</p>
+            <h2 id="form-title">Student registration</h2>
+            <p class="card-description">Please fill in the details below.</p>
           </div>
 
           <form id="registration-form">
             <div class="field">
-              <label for="name">Full name</label>
+              <label for="student-id">Student ID</label>
+              <input id="student-id" name="studentId" type="text" autocomplete="off" maxlength="30" placeholder="Enter student ID" required>
+            </div>
+
+            <div class="field">
+              <label for="name">Student name</label>
               <input id="name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="e.g. Alex Morgan" required>
             </div>
 
             <div class="field">
-              <label for="location">Your location</label>
-              <input id="location" name="location" type="text" autocomplete="address-level2" maxlength="80" placeholder="City or boarding station" required>
+              <label for="location">Location</label>
+              <input id="location" name="location" type="text" autocomplete="address-level2" maxlength="100" placeholder="City or town" required>
+            </div>
+
+            <div class="field">
+              <label for="date-of-birth">Date of birth</label>
+              <input id="date-of-birth" name="dateOfBirth" type="date" autocomplete="bday" required>
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label for="age">Age</label>
-                <input id="age" name="age" type="number" min="1" max="120" step="1" inputmode="numeric" placeholder="Your age" required>
+                <label for="class">Class</label>
+                <select id="class" name="class" required>
+                  <option value="" disabled selected>Select class</option>
+                  <option value="1">Class 1</option>
+                  <option value="2">Class 2</option>
+                  <option value="3">Class 3</option>
+                  <option value="4">Class 4</option>
+                  <option value="5">Class 5</option>
+                  <option value="6">Class 6</option>
+                  <option value="7">Class 7</option>
+                  <option value="8">Class 8</option>
+                  <option value="9">Class 9</option>
+                  <option value="10">Class 10</option>
+                  <option value="11">Class 11</option>
+                  <option value="12">Class 12</option>
+                </select>
               </div>
               <div class="field">
-                <label for="destination">Destination</label>
-                <select id="destination" name="destination" required>
-                  <option value="" disabled selected>Select a city</option>
-                  <option value="Agra">Agra</option>
-                  <option value="Bengaluru">Bengaluru</option>
-                  <option value="Chennai">Chennai</option>
-                  <option value="Delhi">Delhi</option>
-                  <option value="Jaipur">Jaipur</option>
-                  <option value="Kolkata">Kolkata</option>
-                  <option value="Mumbai">Mumbai</option>
-                  <option value="Other">Other</option>
+                <label for="section">Section</label>
+                <select id="section" name="section" required>
+                  <option value="" disabled selected>Select section</option>
+                  <option value="A">Section A</option>
+                  <option value="B">Section B</option>
+                  <option value="C">Section C</option>
+                  <option value="D">Section D</option>
                 </select>
               </div>
             </div>
@@ -84,12 +103,12 @@
             <button class="submit-button" type="submit">
               Submit registration <span aria-hidden="true">→</span>
             </button>
-            <p class="form-footnote"><span aria-hidden="true">▣</span> Your details are used for this registration.</p>
+            <p class="form-footnote"><span aria-hidden="true">✦</span> Please check all details before submitting.</p>
             <p class="form-message" id="form-message" role="status" aria-live="polite" hidden></p>
           </form>
         </section>
       </section>
-      <footer class="page-footer"><span>TRACKLINE RAILWAYS</span><span>Every journey has a beginning.</span></footer>
+      <footer class="page-footer"><span>EVERGREEN ACADEMY</span><span>Learn, grow, and flourish.</span></footer>
     </main>
   </body>
 </html>
