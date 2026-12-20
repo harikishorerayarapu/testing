@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8e9">
+    <meta name="description" content="A sunny honeycomb surrounded by busy, flying honey bees.">
+    <title>The Honey Garden</title>
+    <link rel="stylesheet" href="honeycomb.css">
+    <script src="honeycomb.js" defer></script>
+  </head>
+  <body>
+    <main class="garden">
+      <header class="site-header">
+        <a class="brand" href="honeycomb.html" aria-label="The Honey Garden home">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>the honey <span>garden</span></span>
+        </a>
+        <span class="live-note"><span class="live-dot"></span> A little world in bloom</span>
+      </header>
+
+      <section class="scene" aria-labelledby="page-title">
+        <div class="intro">
+          <p class="eyebrow"><span></span>BUZZING WITH LIFE</p>
+          <h1 id="page-title">Welcome to the<br><span>honey garden.</span></h1>
+          <p class="intro-copy">A warm little home, and a busy little crew. Watch the bees circle their golden honeycomb.</p>
+          <button class="flight-toggle" id="flight-toggle" type="button" aria-pressed="false">
+            <span class="toggle-icon" aria-hidden="true">Ⅱ</span>
+            <span class="toggle-label">Pause the bees</span>
+          </button>
+          <p class="flight-note"><span aria-hidden="true">✦</span> Take a moment. Everything is buzzing along.</p>
+        </div>
+
+        <div class="hive-art" aria-label="An animated honeycomb surrounded by flying honey bees" role="img">
+          <div class="sun-glow"></div>
+          <svg id="hive-scene" viewBox="0 0 640 520" aria-hidden="true">
+            <defs>
+              <radialGradient id="hive-light">
+                <stop offset="0" stop-color="#ffe7a6" stop-opacity=".85"/>
+                <stop offset="1" stop-color="#ffe7a6" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="cell-fill" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffdc79"/>
+                <stop offset="1" stop-color="#f6b83f"/>
+              </linearGradient>
+              <linearGradient id="cell-fill-light" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffedb0"/>
+                <stop offset="1" stop-color="#ffd976"/>
+              </linearGradient>
+            </defs>
+            <circle class="hive-halo" cx="320" cy="260" r="205" fill="url(#hive-light)"/>
+            <g id="honeycomb"></g>
+            <g id="bees"></g>
+          </svg>
+          <span class="scene-caption"><span class="caption-dot"></span>HIVE NO. 01 <span>·</span> ALL IS WELL</span>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>MADE FOR SUNNY DAYS</span>
+        <span class="footer-bee" aria-hidden="true">✳</span>
+        <span>KEEP ON BUZZING</span>
+      </footer>
+    </main>
+  </body>
+</html>
